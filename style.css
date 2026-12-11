@@ -826,3 +826,37 @@ h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; line
 }
 .back-link { display: inline-block; margin-top: 48px; text-underline-offset: 4px; }
 .legal .site-footer, body.legal-page .site-footer { padding-bottom: 48px; }
+
+/* ---------- 受講生のインタビュー動画（2026-12-11 追加） ---------- */
+.voice-film {
+  max-width: 640px;
+  margin: 0 auto 36px;
+}
+.voice-film__title {
+  margin-bottom: 14px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  text-align: center;
+}
+.voice-film video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: var(--navy);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.voice-film figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--navy-soft);
+  text-align: center;
+}
+.voice-more { margin-top: 18px; }
+.voice-more a {
+  font-size: 0.95rem;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--gold);
+}
